@@ -1,0 +1,46 @@
+{
+  "id": "muse_001",
+  "title": "Mi familia el 24 vs yo",
+  "escenas": [
+    {
+      "etiqueta": "MI FAMILIA MAÑANA",
+      "texto": "TODOS ARREGLÁNDOSE DESDE LAS 4 PM",
+      "remate": "FOTOS, CENA, BAILE Y DESORDEN",
+      "remate_en": 1.5,
+      "fondo": "navidad",
+      "animo": "panico",
+      "accesorios": [
+        "gorro"
+      ],
+      "duracion": 3.5,
+      "musica": "navidena",
+      "sonido": "pop",
+      "remate_sonido": "boing"
+    },
+    {
+      "etiqueta": "YO",
+      "texto": "EN PIJAMA ESPERANDO LA COMIDA",
+      "remate": "SOLO VINE POR EL POSTRE",
+      "remate_en": 1.5,
+      "fondo": "navidad",
+      "animo": "feliz",
+      "accesorios": [
+        "plato"
+      ],
+      "gordura": 1.4,
+      "duracion": 3.5,
+      "musica": "navidena",
+      "sonido": "pop",
+      "remate_sonido": "disco"
+    }
+  ],
+  "caption": "¿Quién más es el de la pijama mañana? 😂 Etiqueta a tu familia 👇",
+  "hashtags": [
+    "#Navidad",
+    "#Humor",
+    "#Nochebuena",
+    "#ReelsVirales",
+    "#Familia"
+  ],
+  "best_post_time": "Miércoles 23 dic, 9:30-10:00 PM hora Colombia"
+}
