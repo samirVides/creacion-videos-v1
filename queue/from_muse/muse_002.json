@@ -1,0 +1,46 @@
+{
+  "id": "muse_002",
+  "title": "Cosas que haré el 24 de diciembre",
+  "escenas": [
+    {
+      "etiqueta": "6 PM",
+      "texto": "BAÑARME Y ARREGLARME",
+      "remate": "7 PM: FOTO FAMILIAR OBLIGATORIA",
+      "remate_en": 1.5,
+      "fondo": "navidad",
+      "animo": "serio",
+      "accesorios": [
+        "lentes"
+      ],
+      "duracion": 3.5,
+      "musica": "navidena",
+      "sonido": "alarma",
+      "remate_sonido": "pop"
+    },
+    {
+      "etiqueta": "8 PM",
+      "texto": "COMER COMO SI NO HUBIERA MAÑANA",
+      "remate": "12 AM: TODAVÍA COMIENDO",
+      "remate_en": 1.5,
+      "fondo": "navidad",
+      "animo": "feliz",
+      "accesorios": [
+        "plato"
+      ],
+      "gordura": 1.9,
+      "duracion": 3.5,
+      "musica": "navidena",
+      "sonido": "golpe",
+      "remate_sonido": "boing"
+    }
+  ],
+  "caption": "Mi itinerario oficial de hoy 🎄 ¿A qué hora empiezas tú? 👇",
+  "hashtags": [
+    "#24DeDiciembre",
+    "#Navidad",
+    "#Humor",
+    "#FacebookReels",
+    "#Nochebuena"
+  ],
+  "best_post_time": "Jueves 24 dic, 8:00-10:00 AM hora Colombia"
+}
