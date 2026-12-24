@@ -4,13 +4,14 @@ Reels animados gratis y sin internet: gato dibujado por código + textos + músi
 Usa solo lo que ya está instalado (cairo, Pango, Pillow, ffmpeg). Escrito por Claude.
 
   python3 scripts/reel_animado.py queue/from_claude/claude_001.json     un reel
+  python3 scripts/reel_animado.py --voz ARCHIVO.json                    con voz que lee el guion, 12 s o más
   python3 scripts/reel_animado.py --todos                               los pendientes de queue/ (no repite los ya hechos)
 
 Acepta dos formatos de JSON:
   1. "escenas": [...]                     gato animado, ver GUIA_REELS.md
   2. image_path + top_text + bottom_text  el formato de Antigravity, le agrega música y ritmo
 """
-import array, json, math, random, subprocess, sys, tempfile, wave
+import array, json, math, random, re, subprocess, sys, tempfile, wave
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
@@ -229,9 +230,19 @@ def ojos(c, t, animo):
                 elipse(c, x + s * 14, y + 50 + p * 120, 11, 17, (.45, .78, 1, 1 - p), 0)
 
 
-def boca(c, t, animo):
+def volumen_voz(e, t):
+    """Qué tan fuerte suena la voz en este instante (0 a 1)."""
+    for ini, v in e.get("_voces", []):
+        k = int((t - ini) * SR)
+        if 0 <= k < len(v): return max(map(abs, v[k:k + SR // FPS:12]))
+    return 0
+
+
+def boca(c, t, animo, voz=0):
     poligono(c, [(-17, 44), (17, 44), (0, 62)], (.95, .50, .52), 7)
-    if animo in ("feliz", "picaro"):
+    if voz > .12 and animo not in ("dormido", "muerto"):
+        elipse(c, 0, 92, 30, 8 + 26 * voz, (.55, .12, .16), 8)
+    elif animo in ("feliz", "picaro"):
         for s in (-1, 1):
             trazo(c, [(0, 64), (s * 8, 92), (s * 44, 92), (s * 50, 66)], 9)
     elif animo == "panico":
@@ -267,7 +278,7 @@ def gato(c, t, e):
     elipse(c, 0, 0, 196, 160, NARANJA)
     for dx, l in ((-34, 44), (0, 62), (34, 44)): trazo(c, [(dx, -146), (dx * .9, -146 + l)], 14, NARANJA_OSC)
     for s in (-1, 1): elipse(c, s * 36, 78, 56, 44, CREMA, 0)
-    ojos(c, t, animo); boca(c, t, animo)
+    ojos(c, t, animo); boca(c, t, animo, volumen_voz(e, t))
     for s in (-1, 1):
         for dy in (-10, 12): trazo(c, [(s * 118, 62 + dy * .6), (s * 226, 56 + dy * 2.4)], 5)
     if "lentes" in acc:
@@ -381,9 +392,9 @@ def cuadro(c, t, e):
     if e.get("etiqueta"):
         y += escribir(c, e["etiqueta"], y, 50, (.10, .08, .10), rebote(t), alto=70, caja_color=(1, .85, .25)) + 36
     if e.get("texto"):
-        y += escribir(c, e["texto"], y, 76, (1, 1, 1), rebote(t - .10), alto=250 if e.get("remate") else 380) + 8
+        y += escribir(c, e["texto"], y, 76, (1, 1, 1), rebote(t - .10), alto=175 if e.get("remate") else 380) + 8
     if e.get("remate"):
-        escribir(c, e["remate"], y, 72, (1, .87, .25), rebote(t - e["remate_en"]), alto=max(90, 745 - y))
+        escribir(c, e["remate"], y, 72, (1, .87, .25), rebote(t - e["remate_en"]), alto=max(90, (690 if "gorro" in e.get("accesorios", []) else 735) - y))
 
 
 # ---------------------------------------------------------------- música y efectos
@@ -461,6 +472,78 @@ def efecto(buf, nombre, t):
     elif nombre: raise SystemExit(f"Sonido desconocido: {nombre}")
 
 
+# ---------------------------------------------------------------- voz
+MINIMO_CON_VOZ = 12.0
+PIPER = RAIZ / "herramientas" / "piper" / "bin" / "python"
+VOZ = RAIZ / "herramientas" / "voz" / "es_MX-ald-medium.onnx"
+
+
+def hora_hablada(m):
+    h, mi, am = int(m[1]), int(m[2] or 0), m[3].lower() == "a"
+    parte = ("de la noche" if h == 12 else "de la mañana") if am else ("del día" if h == 12 else "de la tarde" if h < 7 else "de la noche")
+    return f"{h}{f' y {mi}' if mi else ''} {parte}"
+
+
+def para_leer(texto):
+    """Pasa el texto de pantalla a algo que una voz lea bien."""
+    s = texto.lower().replace("·", ",").replace("6to", "sexto").replace(" vs ", " contra ")
+    s = re.sub(r"\b(\d{1,2})(?::(\d\d))?\s*([ap])\.?m\b\.?", hora_hablada, s)
+    s = re.sub(r"\bmin\b", "minutos", s)
+    s = re.sub(r"\$\s*(\d+)[.,](\d\d)\b", r"\1 pesos con \2", s); s = re.sub(r"\$\s*(\d+)", r"\1 pesos", s)
+    s = re.sub(r"[^\w\s.,:;¿?¡!%-]", "", s)               # comillas y emojis
+    return re.sub(r"\s+", " ", s).strip()
+
+
+def hablar(texto, ruta):
+    """Sintetiza y devuelve las muestras (-1 a 1) a SR, sin silencios en las puntas."""
+    if PIPER.exists() and VOZ.exists():      # voz natural
+        orden = [str(PIPER), "-m", "piper", "-m", str(VOZ), "-f", str(ruta), "--sentence-silence", "0.25"]
+    else:                                    # respaldo robótico, si falta la carpeta herramientas/
+        orden = ["espeak-ng", "-v", "es-419", "-s", "165", "-p", "42", "-w", str(ruta), "--stdin"]
+    subprocess.run(orden, input=texto + "\n", text=True, check=True, capture_output=True)
+    corte = "silenceremove=start_periods=1:start_threshold=-45dB"
+    crudo = subprocess.run(["ffmpeg", "-v", "error", "-i", str(ruta), "-af",
+                            f"{corte},areverse,{corte},areverse,highpass=f=90,acompressor=threshold=-20dB:ratio=3",
+                            "-f", "s16le", "-ac", "1", "-ar", str(SR), "-"], capture_output=True, check=True).stdout
+    m = array.array("h", crudo); pico = max(map(abs, m), default=0)
+    if not pico: raise SystemExit(f"La voz salió vacía: {texto}")
+    return array.array("d", (v / pico for v in m))
+
+
+def poner_voz(escenas, tmp):
+    """Graba el guion y estira cada escena para que quepa lo que se dice."""
+    for i, e in enumerate(escenas):
+        intro = ". ".join(para_leer(e[k]).rstrip(".") for k in ("etiqueta", "texto") if e.get(k))
+        e["_voces"], fin = [], .25
+        if intro:
+            v = hablar(intro, tmp / f"{i}a.wav"); e["_voces"].append((fin, v)); fin += len(v) / SR
+        if e.get("remate"):
+            fin += .35; e["remate_en"] = fin
+            v = hablar(para_leer(e["remate"]), tmp / f"{i}b.wav"); e["_voces"].append((fin + .12, v)); fin += .12 + len(v) / SR
+        e["duracion"] = max(e["duracion"], fin + .6)
+    falta = MINIMO_CON_VOZ + .1 - sum(e["duracion"] for e in escenas)
+    for e in escenas:
+        # se redondea a cuadros enteros para que voz e imagen no se separen
+        e["duracion"] = math.ceil((e["duracion"] + max(0, falta) / len(escenas)) * FPS) / FPS
+
+
+def mezclar_voz(pcm, escenas):
+    """Baja la música mientras alguien habla y suma la voz encima."""
+    ini, tramos = 0, []
+    for e in escenas:
+        for d, v in e.get("_voces", []): tramos.append((int((ini + d) * SR), v))
+        ini += e["duracion"]
+    if not tramos: return pcm
+    nivel, k, paso = 1.0, 0, 1 / (.12 * SR); n = len(pcm)
+    for i in range(n):
+        while k < len(tramos) and i >= tramos[k][0] + len(tramos[k][1]): k += 1
+        habla = k < len(tramos) and i >= tramos[k][0] - int(.12 * SR)
+        nivel = max(.22, nivel - paso) if habla else min(.75, nivel + paso / 3)
+        v = tramos[k][1][i - tramos[k][0]] if k < len(tramos) and i >= tramos[k][0] else 0
+        pcm[i] = int(max(-30000, min(30000, pcm[i] * nivel + 25000 * v)))
+    return pcm
+
+
 def audio(escenas, ruta):
     total = sum(e["duracion"] for e in escenas); buf = array.array("d", bytes(8 * int(total * SR)))
     t, i = 0, 0
@@ -474,6 +557,7 @@ def audio(escenas, ruta):
         musica(buf, escenas[i].get("musica", "comica"), t, fin); t, i = fin, j
     pico = max(map(abs, buf)) or 1; g = 1.5 / pico
     n = len(buf); pcm = array.array("h", (int(27500 * math.tanh(v * g) / math.tanh(1.5) * min(1, (n - k) / 2000)) for k, v in enumerate(buf)))
+    pcm = mezclar_voz(pcm, escenas)
     with wave.open(str(ruta), "wb") as w:
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes(pcm.tobytes())
 
@@ -494,12 +578,15 @@ def leer(ruta):
     return s
 
 
-def generar(ruta):
-    s = leer(ruta); escenas = s["escenas"]; SALIDA.mkdir(parents=True, exist_ok=True)
+def generar(ruta, voz=False):
+    s = leer(ruta); escenas = s["escenas"]
+    if voz: s["id"] += "_voz"
+    SALIDA.mkdir(parents=True, exist_ok=True)
     mp4 = SALIDA / f"{s['id']}.mp4"; random.seed(7)
     sup = cairo.ImageSurface(cairo.FORMAT_RGB24, W, H); c = cairo.Context(sup)
-    total = sum(e["duracion"] for e in escenas)
     with tempfile.TemporaryDirectory() as tmp:
+        if voz: poner_voz(escenas, Path(tmp))
+        total = sum(e["duracion"] for e in escenas)
         wav = Path(tmp) / "a.wav"; audio(escenas, wav)
         ff = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "bgra", "-s", f"{W}x{H}", "-r", str(FPS),
                                "-i", "-", "-i", str(wav), "-c:v", "libopenh264", "-b:v", "6M", "-pix_fmt", "yuv420p",
@@ -518,25 +605,25 @@ def generar(ruta):
     print(f"Listo: {mp4} ({total:.1f}s)", flush=True)
 
 
-def intentar(ruta):
+def intentar(ruta, voz=False):
     """Un JSON con errores no detiene a los demás."""
     try:
-        generar(ruta); return True
+        generar(ruta, voz); return True
     except (SystemExit, Exception) as err:
         print(f"Omitido {Path(ruta).name}: {type(err).__name__}: {err}", flush=True); return False
 
 
-def pendiente(ruta):
-    try: return not (SALIDA / f"{leer(ruta)['id']}.mp4").exists()
+def pendiente(ruta, voz=False):
+    try: return not (SALIDA / f"{leer(ruta)['id']}{'_voz' if voz else ''}.mp4").exists()
     except (SystemExit, Exception): return True          # que intentar() informe el error
 
 
 if __name__ == "__main__":
-    args = sys.argv[1:]
-    if args == ["--todos"]: rutas = [r for r in sorted((RAIZ / "queue").glob("*/*.json")) if pendiente(r)]
+    args = sys.argv[1:]; voz = "--voz" in args; args = [a for a in args if a != "--voz"]
+    if args == ["--todos"]: rutas = [r for r in sorted((RAIZ / "queue").glob("*/*.json")) if pendiente(r, voz)]
     elif args and not args[0].startswith("-"): rutas = args
     else: raise SystemExit(__doc__)
     with ProcessPoolExecutor(3) as grupo:                 # tres a la vez, para no ahogar el computador
-        bien = list(grupo.map(intentar, rutas))
+        bien = list(grupo.map(intentar, rutas, [voz] * len(rutas)))
     print(f"{sum(bien)} de {len(rutas)} listos")
     sys.exit(0 if all(bien) else 1)

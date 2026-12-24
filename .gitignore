@@ -7,3 +7,5 @@ output/reels/*_frame.png
 __pycache__/
 *.pyc
 .DS_Store
+# Programa de voz Piper (se descarga, no va a GitHub)
+herramientas/

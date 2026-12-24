@@ -18,6 +18,16 @@ python3 scripts/reel_animado.py queue/from_claude/claude_001.json
 
 El video y su ficha (texto para publicar, hashtags, música, horario) quedan en `output/reels/`.
 
+## Ponerle voz
+
+```bash
+python3 scripts/reel_animado.py --voz queue/from_muse/muse_001.json
+```
+
+Usa Piper con una voz mexicana natural, instalada en `herramientas/` (no va a GitHub). Si esa carpeta falta, usa la voz robótica del sistema.
+
+Lee el guion en español, alarga el video a 12 segundos o más y guarda `<id>_voz.mp4` aparte. Con `--voz --todos` hace todos los que no tienen versión con voz.
+
 ## Opción 1: gato animado
 
 ```json
