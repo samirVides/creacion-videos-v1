@@ -1,0 +1,52 @@
+{
+  "id": "muse_007",
+  "title": "Giran alrededor de un vacío",
+  "formato": "9:16, 1080x1920, 35-40 segundos, animación 3D estilizada / 2.5D, narración en español pausada y melancólica",
+  "estilo_propio": "No copiar el reel de referencia: otro dato, otra metáfora, otra escena humana y otro cierre. Firma propia: rótulo en pastilla con color propio por historia, órbita/haz punteado, texto de cierre abajo a la izquierda con una palabra en color.",
+  "visual": "Plutón beige a la izquierda y Caronte gris, más pequeño, a la derecha, sobre fondo negro azulado. Ambos orbitan lentamente un punto vacío luminoso entre los dos, marcado con una órbita punteada. Nunca se acercan. Texto blanco abajo a la izquierda, palabra 'vacío' en cian.",
+  "escenas": [
+    {
+      "duracion": 2.8,
+      "texto": "Plutón no gira alrededor de Caronte.",
+      "animacion": "fade-in suave de la frase, movimiento continuo del fondo, sin corte brusco"
+    },
+    {
+      "duracion": 2.8,
+      "texto": "Caronte tampoco gira alrededor de Plutón.",
+      "animacion": "fade-in suave de la frase, movimiento continuo del fondo, sin corte brusco"
+    },
+    {
+      "duracion": 2.8,
+      "texto": "Los dos giran alrededor de un punto vacío entre ellos.",
+      "animacion": "fade-in suave de la frase, movimiento continuo del fondo, sin corte brusco"
+    },
+    {
+      "duracion": 2.8,
+      "texto": "Hay vínculos así:",
+      "animacion": "fade-in suave de la frase, movimiento continuo del fondo, sin corte brusco"
+    },
+    {
+      "duracion": 2.8,
+      "texto": "ya no se sostienen entre ustedes, sostienen lo que quedó en el medio.",
+      "animacion": "fade-in suave de la frase, movimiento continuo del fondo, sin corte brusco"
+    }
+  ],
+  "audio": "Voz narrada en español, seria y melancólica en el dato; en el giro gracioso bajar el tono, seco, sin reírse, y dejar 1 segundo de pausa. Subtítulos blancos sincronizados; piano ambiental bajo y canción emocional suave solo en el cierre.",
+  "caption": "Hay vínculos que ya no se sostienen entre dos… sostienen lo que quedó en el medio 🌌 ¿Te proyectaste? 👇",
+  "hashtags": [
+    "#pluton",
+    "#espacio",
+    "#desamor",
+    "#reflexion",
+    "#reels"
+  ],
+  "comentario_fijado": "¿Costumbre o amor? 👇",
+  "dato_real": "Plutón y Caronte orbitan un centro de masa común situado en el espacio entre ambos, fuera de Plutón, y se muestran siempre la misma cara.",
+  "best_post_time": "9:00-9:30 PM hora Colombia (contenido emocional nocturno)",
+  "nota": "Historia original en la fórmula dato real + metáfora emocional. No reutiliza el tema, las frases ni el caption del reel de referencia.",
+  "estructura": "Tres actos: 0-16s dato real con prueba visual y rótulo superior; 16-26s giro gracioso por contraste de tiempos (el universo tarda millones de años / la ex tardó días), dicho seco, con pausa de un segundo para la risa; 26-40s escena humana nocturna y cierre emocional breve que vuelve en bucle a la primera imagen.",
+  "rotulo_superior": "UN PUNTO VACÍO",
+  "escena_humana": "Cocina nocturna: dos personas cenan en silencio en extremos opuestos de la mesa; en el centro, una silla vacía con objetos de la rutina. La cámara gira lentamente alrededor de la mesa.",
+  "narracion": "Plutón no gira alrededor de Caronte. Caronte tampoco gira alrededor de Plutón. Los dos giran alrededor de un punto vacío que quedó entre ellos, y se miran siempre con la misma cara. Ellos llevan miles de millones de años sin soltarse. Nosotros no duramos ni el mes gratis de la suscripción compartida. Y aun así, aquí seguimos, dando vueltas alrededor de lo que quedó en el medio.",
+  "giro_gracioso": "Plutón y Caronte llevan miles de millones de años sin soltarse. Nosotros no duramos ni el mes gratis de la suscripción compartida."
+}

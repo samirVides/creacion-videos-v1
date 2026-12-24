@@ -1,0 +1,52 @@
+{
+  "id": "muse_010",
+  "title": "En Marte, la despedida es azul",
+  "formato": "9:16, 1080x1920, 35-40 segundos, animación 3D estilizada / 2.5D, narración en español pausada y melancólica",
+  "estilo_propio": "No copiar el reel de referencia: otro dato, otra metáfora, otra escena humana y otro cierre. Firma propia: rótulo en pastilla con color propio por historia, órbita/haz punteado, texto de cierre abajo a la izquierda con una palabra en color.",
+  "visual": "Horizonte marciano rojizo en el tercio inferior, Sol pequeño bajando y un halo azul alrededor del Sol que crece al final. Cielo ocre que se oscurece. Sin personajes. Texto blanco abajo a la izquierda, palabra 'azul' en azul claro.",
+  "escenas": [
+    {
+      "duracion": 2.8,
+      "texto": "En Marte, el atardecer es azul.",
+      "animacion": "fade-in suave de la frase, movimiento continuo del fondo, sin corte brusco"
+    },
+    {
+      "duracion": 2.8,
+      "texto": "El planeta rojo se despide en azul.",
+      "animacion": "fade-in suave de la frase, movimiento continuo del fondo, sin corte brusco"
+    },
+    {
+      "duracion": 2.8,
+      "texto": "Su polvo fino deja pasar la luz azul cerca del Sol.",
+      "animacion": "fade-in suave de la frase, movimiento continuo del fondo, sin corte brusco"
+    },
+    {
+      "duracion": 2.8,
+      "texto": "Lejos de casa, todo se ve distinto.",
+      "animacion": "fade-in suave de la frase, movimiento continuo del fondo, sin corte brusco"
+    },
+    {
+      "duracion": 2.8,
+      "texto": "Hasta la despedida.",
+      "animacion": "fade-in suave de la frase, movimiento continuo del fondo, sin corte brusco"
+    }
+  ],
+  "audio": "Voz narrada en español, seria y melancólica en el dato; en el giro gracioso bajar el tono, seco, sin reírse, y dejar 1 segundo de pausa. Subtítulos blancos sincronizados; piano ambiental bajo y canción emocional suave solo en el cierre.",
+  "caption": "Lejos de casa, hasta la despedida se ve distinta 🔵 Mándaselo a quien está lejos 👇",
+  "hashtags": [
+    "#marte",
+    "#espacio",
+    "#extrañar",
+    "#reflexion",
+    "#reels"
+  ],
+  "comentario_fijado": "¿A quién extrañas desde lejos? 👇",
+  "dato_real": "Según la NASA, los atardeceres marcianos se verían azulados cerca del Sol por el polvo fino de la atmósfera; el resto del cielo tiende a amarillo/naranja.",
+  "best_post_time": "9:00-9:30 PM hora Colombia (contenido emocional nocturno)",
+  "nota": "Historia original en la fórmula dato real + metáfora emocional. No reutiliza el tema, las frases ni el caption del reel de referencia.",
+  "estructura": "Tres actos: 0-16s dato real con prueba visual y rótulo superior; 16-26s giro gracioso por contraste de tiempos (el universo tarda millones de años / la ex tardó días), dicho seco, con pausa de un segundo para la risa; 26-40s escena humana nocturna y cierre emocional breve que vuelve en bucle a la primera imagen.",
+  "rotulo_superior": "ATARDECER AZUL",
+  "escena_humana": "Cuarto pequeño en otra ciudad: una persona en videollamada mira por la ventana un atardecer distinto mientras en la pantalla su familia cena lejos; cuelga y se queda mirando el cielo.",
+  "narracion": "En Marte, el atardecer es azul. El planeta rojo, el de la tierra oxidada y el cielo ocre, se despide cada día con un halo azul alrededor del Sol. En Marte el atardecer es azul. Aquí el azul me lo dejó ella: dos chulitos, visto, y sin responder. Lejos de casa todo se ve distinto. Hasta la despedida.",
+  "giro_gracioso": "En Marte el atardecer es azul. Aquí el azul me lo dejó ella: dos chulitos, visto, y sin responder."
+}

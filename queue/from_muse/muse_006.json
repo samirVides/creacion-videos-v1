@@ -1,0 +1,52 @@
+{
+  "id": "muse_006",
+  "title": "El Sol que ves ya no es el de ahora",
+  "formato": "9:16, 1080x1920, 35-40 segundos, animación 3D estilizada / 2.5D, narración en español pausada y melancólica",
+  "estilo_propio": "No copiar el reel de referencia: otro dato, otra metáfora, otra escena humana y otro cierre. Firma propia: rótulo en pastilla con color propio por historia, órbita/haz punteado, texto de cierre abajo a la izquierda con una palabra en color.",
+  "visual": "Fondo espacial azul noche con estrellas pequeñas. Sol cálido arriba a la derecha, Tierra abajo a la izquierda. Un haz de luz punteado viaja lentamente del Sol a la Tierra durante todo el reel; zoom out muy lento. Texto blanco abajo a la izquierda, palabra clave en ámbar. Sin personajes, sin gato.",
+  "escenas": [
+    {
+      "duracion": 2.8,
+      "texto": "El Sol que ves…",
+      "animacion": "fade-in suave de la frase, movimiento continuo del fondo, sin corte brusco"
+    },
+    {
+      "duracion": 2.8,
+      "texto": "ya no es el de ahora.",
+      "animacion": "fade-in suave de la frase, movimiento continuo del fondo, sin corte brusco"
+    },
+    {
+      "duracion": 2.8,
+      "texto": "Su luz tardó 8 minutos en llegar hasta ti.",
+      "animacion": "fade-in suave de la frase, movimiento continuo del fondo, sin corte brusco"
+    },
+    {
+      "duracion": 2.8,
+      "texto": "Si se apagara, seguirías creyendo que brilla.",
+      "animacion": "fade-in suave de la frase, movimiento continuo del fondo, sin corte brusco"
+    },
+    {
+      "duracion": 2.8,
+      "texto": "A veces pasa igual con una persona: la sigues viendo como era, cuando ya cambió.",
+      "animacion": "fade-in suave de la frase, movimiento continuo del fondo, sin corte brusco"
+    }
+  ],
+  "audio": "Voz narrada en español, seria y melancólica en el dato; en el giro gracioso bajar el tono, seco, sin reírse, y dejar 1 segundo de pausa. Subtítulos blancos sincronizados; piano ambiental bajo y canción emocional suave solo en el cierre.",
+  "caption": "¿Extrañas a la persona… o a la versión que conociste? 🌅 Mándaselo a quien todavía mira hacia atrás 👇",
+  "hashtags": [
+    "#espacio",
+    "#astronomia",
+    "#desamor",
+    "#reflexion",
+    "#reels"
+  ],
+  "comentario_fijado": "¿Te pasó con alguien? Te leo 👇",
+  "dato_real": "La luz del Sol tarda en promedio unos 8 minutos y 19 segundos en llegar a la Tierra.",
+  "best_post_time": "9:00-9:30 PM hora Colombia (contenido emocional nocturno)",
+  "nota": "Historia original en la fórmula dato real + metáfora emocional. No reutiliza el tema, las frases ni el caption del reel de referencia.",
+  "estructura": "Tres actos: 0-16s dato real con prueba visual y rótulo superior; 16-26s giro gracioso por contraste de tiempos (el universo tarda millones de años / la ex tardó días), dicho seco, con pausa de un segundo para la risa; 26-40s escena humana nocturna y cierre emocional breve que vuelve en bucle a la primera imagen.",
+  "rotulo_superior": "8 MINUTOS DE RETRASO",
+  "escena_humana": "Interior nocturno cálido: una persona mira fotos viejas en el teléfono y sonríe con una versión de alguien que ya no está así; la foto se congela mientras fuera la luz cambia.",
+  "narracion": "El Sol que ves ya no es el de ahora. Su luz tardó ocho minutos en llegar hasta ti. Si se apagara en este instante, seguirías viéndolo brillar, creyendo que todo sigue igual. El Sol tarda ocho minutos en avisarte que se apagó. Ella tardó ocho minutos en cambiar la foto de perfil… y salir abrazada de otro. Y tú todavía mirando las fotos viejas, hablándole a una versión que ya no existe.",
+  "giro_gracioso": "El Sol tarda ocho minutos en avisarte que se apagó. Ella tardó ocho minutos en cambiar la foto de perfil… y salir abrazada de otro."
+}

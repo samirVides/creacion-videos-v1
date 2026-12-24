@@ -1,0 +1,52 @@
+{
+  "id": "muse_008",
+  "title": "No todos sanan en la misma dirección",
+  "formato": "9:16, 1080x1920, 35-40 segundos, animación 3D estilizada / 2.5D, narración en español pausada y melancólica",
+  "estilo_propio": "No copiar el reel de referencia: otro dato, otra metáfora, otra escena humana y otro cierre. Firma propia: rótulo en pastilla con color propio por historia, órbita/haz punteado, texto de cierre abajo a la izquierda con una palabra en color.",
+  "visual": "Venus crema/dorado grande al centro-izquierda, girando muy despacio en sentido contrario a una flecha orbital punteada. Sol pequeño a la derecha. Fondo violeta oscuro. Texto blanco abajo a la izquierda, palabra 'al revés' en dorado.",
+  "escenas": [
+    {
+      "duracion": 2.8,
+      "texto": "En Venus, el Sol saldría por el oeste.",
+      "animacion": "fade-in suave de la frase, movimiento continuo del fondo, sin corte brusco"
+    },
+    {
+      "duracion": 2.8,
+      "texto": "Gira al revés que casi todos los planetas.",
+      "animacion": "fade-in suave de la frase, movimiento continuo del fondo, sin corte brusco"
+    },
+    {
+      "duracion": 2.8,
+      "texto": "Y tarda más en girar sobre sí mismo que en darle la vuelta al Sol.",
+      "animacion": "fade-in suave de la frase, movimiento continuo del fondo, sin corte brusco"
+    },
+    {
+      "duracion": 2.8,
+      "texto": "No todos sanan en la misma dirección.",
+      "animacion": "fade-in suave de la frase, movimiento continuo del fondo, sin corte brusco"
+    },
+    {
+      "duracion": 2.8,
+      "texto": "Y no por eso están perdidos.",
+      "animacion": "fade-in suave de la frase, movimiento continuo del fondo, sin corte brusco"
+    }
+  ],
+  "audio": "Voz narrada en español, seria y melancólica en el dato; en el giro gracioso bajar el tono, seco, sin reírse, y dejar 1 segundo de pausa. Subtítulos blancos sincronizados; piano ambiental bajo y canción emocional suave solo en el cierre.",
+  "caption": "Venus gira al revés que casi todos… y nadie le dice que está mal 🪐 Mándaselo a quien está sanando a su ritmo 👇",
+  "hashtags": [
+    "#venus",
+    "#espacio",
+    "#sanar",
+    "#reflexion",
+    "#reels"
+  ],
+  "comentario_fijado": "¿Estás sanando a tu ritmo o al de los demás? 👇",
+  "dato_real": "Venus rota en sentido retrógrado en unos 243 días terrestres, más que su año de unos 225 días; sus nubes impedirían ver ese amanecer desde la superficie.",
+  "best_post_time": "9:00-9:30 PM hora Colombia (contenido emocional nocturno)",
+  "nota": "Historia original en la fórmula dato real + metáfora emocional. No reutiliza el tema, las frases ni el caption del reel de referencia.",
+  "estructura": "Tres actos: 0-16s dato real con prueba visual y rótulo superior; 16-26s giro gracioso por contraste de tiempos (el universo tarda millones de años / la ex tardó días), dicho seco, con pausa de un segundo para la risa; 26-40s escena humana nocturna y cierre emocional breve que vuelve en bucle a la primera imagen.",
+  "rotulo_superior": "GIRA AL REVÉS",
+  "escena_humana": "Calle al amanecer: una persona camina tranquila en sentido contrario a una multitud borrosa; al final se detiene, respira y el cielo se aclara.",
+  "narracion": "En Venus, el Sol saldría por el oeste. Gira al revés que casi todos los planetas, y tarda más en girar sobre sí mismo que en darle la vuelta al Sol. Venus lleva miles de millones de años girando al revés y nadie lo dejó por eso. A mí me dejaron por contestar «ok» sin emoji. Así que no, no todos sanan en la misma dirección. Y no por eso están perdidos.",
+  "giro_gracioso": "Venus lleva miles de millones de años girando al revés y nadie lo dejó por eso. A mí me dejaron por contestar «ok» sin emoji."
+}

@@ -1,0 +1,52 @@
+{
+  "id": "muse_009",
+  "title": "Viene hacia ti, pero nunca llega",
+  "formato": "9:16, 1080x1920, 35-40 segundos, animación 3D estilizada / 2.5D, narración en español pausada y melancólica",
+  "estilo_propio": "No copiar el reel de referencia: otro dato, otra metáfora, otra escena humana y otro cierre. Firma propia: rótulo en pastilla con color propio por historia, órbita/haz punteado, texto de cierre abajo a la izquierda con una palabra en color.",
+  "visual": "Dos galaxias espirales mínimas, Vía Láctea abajo a la izquierda y Andrómeda arriba a la derecha, acercándose de forma casi imperceptible. Estrellas fijas, zoom in lentísimo. Texto blanco abajo a la izquierda, cifra en cian.",
+  "escenas": [
+    {
+      "duracion": 2.8,
+      "texto": "Una galaxia viene hacia nosotros.",
+      "animacion": "fade-in suave de la frase, movimiento continuo del fondo, sin corte brusco"
+    },
+    {
+      "duracion": 2.8,
+      "texto": "A 400.000 kilómetros por hora.",
+      "animacion": "fade-in suave de la frase, movimiento continuo del fondo, sin corte brusco"
+    },
+    {
+      "duracion": 2.8,
+      "texto": "Está a 2,5 millones de años luz.",
+      "animacion": "fade-in suave de la frase, movimiento continuo del fondo, sin corte brusco"
+    },
+    {
+      "duracion": 2.8,
+      "texto": "Y aun así tardará miles de millones de años en llegar.",
+      "animacion": "fade-in suave de la frase, movimiento continuo del fondo, sin corte brusco"
+    },
+    {
+      "duracion": 2.8,
+      "texto": "Hay personas así: vienen hacia ti toda la vida… y nunca llegan.",
+      "animacion": "fade-in suave de la frase, movimiento continuo del fondo, sin corte brusco"
+    }
+  ],
+  "audio": "Voz narrada en español, seria y melancólica en el dato; en el giro gracioso bajar el tono, seco, sin reírse, y dejar 1 segundo de pausa. Subtítulos blancos sincronizados; piano ambiental bajo y canción emocional suave solo en el cierre.",
+  "caption": "Viene a 400.000 km/h… y aun así no llega 🌌 ¿Conoces a alguien así? Mándaselo sin decir nada 👇",
+  "hashtags": [
+    "#andromeda",
+    "#espacio",
+    "#desamor",
+    "#reflexion",
+    "#reels"
+  ],
+  "comentario_fijado": "¿Esperar o soltar? 👇",
+  "dato_real": "Andrómeda se acerca a unos 400.000 km/h y está a unos 2,5 millones de años luz. Estudios recientes estiman en torno al 50% la probabilidad de una colisión/fusión con la Vía Láctea en miles de millones de años, por eso el texto no afirma que chocarán.",
+  "best_post_time": "9:00-9:30 PM hora Colombia (contenido emocional nocturno)",
+  "nota": "Historia original en la fórmula dato real + metáfora emocional. No reutiliza el tema, las frases ni el caption del reel de referencia.",
+  "estructura": "Tres actos: 0-16s dato real con prueba visual y rótulo superior; 16-26s giro gracioso por contraste de tiempos (el universo tarda millones de años / la ex tardó días), dicho seco, con pausa de un segundo para la risa; 26-40s escena humana nocturna y cierre emocional breve que vuelve en bucle a la primera imagen.",
+  "rotulo_superior": "400.000 KM/H",
+  "escena_humana": "Estación vacía de noche: una persona espera con el teléfono en la mano; el tablero cambia, pasa un tren sin detenerse y ella por fin se levanta y se va.",
+  "narracion": "Una galaxia viene hacia nosotros a cuatrocientos mil kilómetros por hora. Está a dos millones y medio de años luz, y aun así tardará miles de millones de años en llegar. Andrómeda tardará miles de millones de años en llegar. Mi ex llegó en tres días… a la casa de otro. Porque venir hacia ti no es lo mismo que llegar. Y esperar también cansa.",
+  "giro_gracioso": "Andrómeda tardará miles de millones de años en llegar. Mi ex llegó en tres días… a la casa de otro."
+}
