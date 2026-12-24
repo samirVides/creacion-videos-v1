@@ -1,0 +1,45 @@
+{
+  "id": "muse_003",
+  "title": "Qué quieres para Navidad, yo",
+  "escenas": [
+    {
+      "etiqueta": "¿QUÉ QUIERES PARA NAVIDAD?",
+      "texto": "LA GENTE PIDIENDO DE TODO",
+      "remate": "YO SOLO QUIERO UNA COSA",
+      "remate_en": 1.5,
+      "fondo": "navidad",
+      "animo": "serio",
+      "accesorios": [
+        "gorro"
+      ],
+      "duracion": 3.5,
+      "musica": "navidena",
+      "sonido": "pop",
+      "remate_sonido": "trombon"
+    },
+    {
+      "etiqueta": "YO",
+      "texto": "DORMIR SIN QUE NADIE ME DESPIERTE",
+      "remate": "Y QUE NO PREGUNTEN POR EL NOVIO",
+      "remate_en": 1.5,
+      "fondo": "cuarto_noche",
+      "animo": "dormido",
+      "accesorios": [
+        "cobija"
+      ],
+      "duracion": 3.5,
+      "musica": "triste",
+      "sonido": "pop",
+      "remate_sonido": "boing"
+    }
+  ],
+  "caption": "¿Qué pedirías tú? 🎁 Comenta tu deseo real 👇",
+  "hashtags": [
+    "#Navidad",
+    "#Humor",
+    "#ReelsVirales",
+    "#Deseos",
+    "#Familia"
+  ],
+  "best_post_time": "Jueves 24 dic, 6:00 PM hora Colombia"
+}
