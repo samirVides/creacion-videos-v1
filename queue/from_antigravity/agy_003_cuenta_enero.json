@@ -1,0 +1,48 @@
+{
+  "id": "agy_003_cuenta_enero",
+  "title": "Revisando la cuenta después de diciembre",
+  "escenas": [
+    {
+      "etiqueta": "20 DE DICIEMBRE",
+      "texto": "\"LA VIDA ES UNA, HAY QUE DISFRUTARLA\"",
+      "remate": "TARJETAZO A TODO LO QUE SE MUEVE",
+      "remate_en": 1.5,
+      "fondo": "navidad",
+      "animo": "feliz",
+      "accesorios": ["gorro", "lentes", "billetes"],
+      "duracion": 3.2,
+      "musica": "navidena",
+      "sonido": "pop",
+      "remate_sonido": "disco"
+    },
+    {
+      "etiqueta": "2 DE ENERO · APP DEL BANCO",
+      "texto": "ABRO LA APP CON FE Y ESPERANZA...",
+      "remate": "SALDO DISPONIBLE: $3.47 Y UN SUSPIRO",
+      "remate_en": 1.6,
+      "fondo": "gris",
+      "animo": "panico",
+      "accesorios": ["billetera"],
+      "duracion": 3.4,
+      "musica": "triste",
+      "sonido": "golpe",
+      "remate_sonido": "trombon"
+    },
+    {
+      "etiqueta": "ENERO COMPLETO",
+      "texto": "MODO SOBREVIVENCIA ACTIVADO",
+      "remate": "ARROZ CON HUEVO PERO CON DIGNIDAD",
+      "remate_en": 1.4,
+      "fondo": "cuarto_dia",
+      "animo": "zombi",
+      "accesorios": ["plato"],
+      "duracion": 3.0,
+      "musica": "triste",
+      "sonido": "boing",
+      "remate_sonido": "trombon"
+    }
+  ],
+  "caption": "¿Quién más siente que enero tiene 84 días y el banco ya ni contesta? 😭💸 Comparte con tu cómplice de gastos 👇",
+  "hashtags": ["#Humor", "#Memes", "#ReelsVirales", "#FacebookReels", "#CuestaDeEnero", "#FinDeAño"],
+  "best_post_time": "Jueves 9:00 AM o Domingo 8:00 PM (hora local)"
+}

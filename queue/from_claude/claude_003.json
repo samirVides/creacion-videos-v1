@@ -1,0 +1,57 @@
+{
+  "id": "claude_003",
+  "title": "Propósito de año nuevo: ir al gym",
+  "escenas": [
+    {
+      "etiqueta": "1 DE ENERO",
+      "texto": "ESTE AÑO SÍ VOY A ENTRENAR",
+      "fondo": "gym",
+      "animo": "serio",
+      "accesorios": [
+        "banda",
+        "pesas"
+      ],
+      "duracion": 2.8,
+      "musica": "epica"
+    },
+    {
+      "etiqueta": "2 DE ENERO",
+      "texto": "EL DESCANSO TAMBIÉN ES ENTRENAMIENTO",
+      "fondo": "cuarto_dia",
+      "animo": "dormido",
+      "accesorios": [
+        "banda",
+        "cobija"
+      ],
+      "duracion": 2.8,
+      "musica": "comica",
+      "sonido": "disco"
+    },
+    {
+      "etiqueta": "31 DE DICIEMBRE",
+      "texto": "PAGUÉ 12 MESES",
+      "remate": "FUI UNA VEZ. A TOMARME LA FOTO.",
+      "remate_en": 1.3,
+      "remate_sonido": "golpe",
+      "fondo": "gris",
+      "animo": "zombi",
+      "gordura": 1.5,
+      "accesorios": [
+        "banda"
+      ],
+      "duracion": 3.8,
+      "musica": "triste"
+    }
+  ],
+  "suggested_fb_audio": "música motivacional de entrenamiento que se corta de golpe",
+  "caption": "La foto quedó buenísima, eso sí 📸💪 ¿Cuál propósito ya sabes que no vas a cumplir?",
+  "hashtags": [
+    "#Humor",
+    "#Memes",
+    "#AñoNuevo",
+    "#Propósitos",
+    "#Gym",
+    "#Reels"
+  ],
+  "best_post_time": "31 de diciembre o 1 de enero, 7:00 PM a 9:00 PM (hora local)"
+}

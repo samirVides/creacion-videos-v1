@@ -1,0 +1,56 @@
+{
+  "id": "claude_001",
+  "title": "Solo voy a probar un poquito (cena de Navidad)",
+  "escenas": [
+    {
+      "etiqueta": "CENA DE NAVIDAD",
+      "texto": "SOLO VOY A PROBAR UN POQUITO",
+      "fondo": "navidad",
+      "animo": "picaro",
+      "accesorios": [
+        "gorro",
+        "plato"
+      ],
+      "duracion": 2.8,
+      "musica": "navidena"
+    },
+    {
+      "etiqueta": "10 MINUTOS DESPUÉS",
+      "texto": "LLAMEN A MI ABOGADO",
+      "fondo": "navidad",
+      "animo": "muerto",
+      "gordura": 1.9,
+      "accesorios": [
+        "gorro",
+        "plato"
+      ],
+      "duracion": 2.6,
+      "musica": "triste",
+      "sonido": "golpe"
+    },
+    {
+      "texto": "LA TÍA: ¿QUIÉN QUIERE POSTRE?",
+      "remate": "¡YO!",
+      "remate_en": 1.3,
+      "remate_sonido": "golpe",
+      "fondo": "navidad",
+      "animo": "feliz",
+      "gordura": 1.9,
+      "accesorios": [
+        "gorro"
+      ],
+      "duracion": 3.2,
+      "musica": "navidena"
+    }
+  ],
+  "suggested_fb_audio": "un villancico acelerado de la biblioteca de Facebook",
+  "caption": "El estómago del postre es otro, eso es ciencia 🎄😂 Etiqueta al que siempre repite 👇",
+  "hashtags": [
+    "#Humor",
+    "#Memes",
+    "#Navidad",
+    "#CenaNavideña",
+    "#Reels"
+  ],
+  "best_post_time": "24 de diciembre, 6:00 PM a 9:00 PM (hora local)"
+}

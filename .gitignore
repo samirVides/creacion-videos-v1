@@ -1,0 +1,9 @@
+# Videos binarios pesados (se guardan en local en output/reels/)
+*.mp4
+*.mov
+*.wav
+*.mp3
+output/reels/*_frame.png
+__pycache__/
+*.pyc
+.DS_Store

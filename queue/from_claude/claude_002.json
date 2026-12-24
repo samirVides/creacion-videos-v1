@@ -1,0 +1,43 @@
+{
+  "id": "claude_002",
+  "title": "La quincena dura tres días",
+  "escenas": [
+    {
+      "etiqueta": "DÍA DE PAGO",
+      "texto": "PIDAN LO QUE QUIERAN, YO INVITO",
+      "fondo": "fiesta",
+      "animo": "feliz",
+      "accesorios": [
+        "lentes",
+        "billetes"
+      ],
+      "duracion": 3.2,
+      "musica": "fiesta"
+    },
+    {
+      "etiqueta": "TRES DÍAS DESPUÉS",
+      "texto": "DISCULPE...",
+      "remate": "¿EL AGUA TIENE COSTO?",
+      "remate_en": 1.4,
+      "remate_sonido": "trombon",
+      "fondo": "gris",
+      "animo": "triste",
+      "accesorios": [
+        "billetera"
+      ],
+      "duracion": 4.4,
+      "musica": "triste",
+      "sonido": "disco"
+    }
+  ],
+  "suggested_fb_audio": "violín triste dramático de la biblioteca de Facebook",
+  "caption": "Mi sueldo y yo tenemos una relación a distancia 💸😭 ¿A ti cuántos días te dura?",
+  "hashtags": [
+    "#Humor",
+    "#Memes",
+    "#Quincena",
+    "#DíaDePago",
+    "#Reels"
+  ],
+  "best_post_time": "30 de diciembre, 6:00 PM a 9:00 PM (hora local)"
+}

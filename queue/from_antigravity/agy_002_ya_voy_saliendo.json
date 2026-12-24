@@ -1,0 +1,48 @@
+{
+  "id": "agy_002_ya_voy_saliendo",
+  "title": "El amigo que dice 'ya voy saliendo'",
+  "escenas": [
+    {
+      "etiqueta": "8:00 PM · WHATSAPP",
+      "texto": "YO: \"YA VOY SALIENDO, LLEGO EN 10 MIN\"",
+      "remate": "EN REALIDAD: SIGO EN COBIJA VIENDO EL CELULAR",
+      "remate_en": 1.6,
+      "fondo": "cuarto_noche",
+      "animo": "picaro",
+      "accesorios": ["cobija", "celular"],
+      "duracion": 3.4,
+      "musica": "comica",
+      "sonido": "pop",
+      "remate_sonido": "boing"
+    },
+    {
+      "etiqueta": "8:25 PM",
+      "texto": "\"ESTOY A DOS CUADRAS, HAY TRÁFICO\"",
+      "remate": "AÚN NI ME HE METIDO A BAÑAR 💀",
+      "remate_en": 1.5,
+      "fondo": "cuarto_noche",
+      "animo": "panico",
+      "accesorios": ["celular"],
+      "duracion": 3.2,
+      "musica": "comica",
+      "sonido": "alarma",
+      "remate_sonido": "golpe"
+    },
+    {
+      "etiqueta": "9:15 PM",
+      "texto": "LLEGO CON LENTES OSCUROS COMO SI NADA",
+      "remate": "\"¿LLEVAN MUCHO ESPERANDO?\"",
+      "remate_en": 1.4,
+      "fondo": "fiesta",
+      "animo": "feliz",
+      "accesorios": ["lentes"],
+      "duracion": 3.0,
+      "musica": "fiesta",
+      "sonido": "disco",
+      "remate_sonido": "trombon"
+    }
+  ],
+  "caption": "Todos tenemos a ese amigo que dice 'ya voy llegando' y todavía está en pijama 😂 Etiquétalo sin decir su nombre 👇",
+  "hashtags": ["#Humor", "#Memes", "#ReelsVirales", "#FacebookReels", "#Amigos", "#Impuntual"],
+  "best_post_time": "Viernes 6:30 PM o Sábado 9:00 PM (hora local)"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "claude_004",
+  "title": "Hoy sí me duermo temprano",
+  "escenas": [
+    {
+      "etiqueta": "10:00 PM",
+      "texto": "HOY SÍ ME DUERMO TEMPRANO",
+      "fondo": "cuarto_noche",
+      "animo": "feliz",
+      "accesorios": [
+        "cobija"
+      ],
+      "duracion": 2.6,
+      "musica": "comica"
+    },
+    {
+      "etiqueta": "3:52 AM",
+      "texto": "INVESTIGANDO SI LOS PULPOS CELEBRAN SU CUMPLEAÑOS",
+      "fondo": "cuarto_noche",
+      "animo": "hipnotizado",
+      "accesorios": [
+        "celular"
+      ],
+      "duracion": 3.2,
+      "musica": "comica",
+      "sonido": "golpe"
+    },
+    {
+      "etiqueta": "6:00 AM",
+      "texto": "BUENOS DÍAS",
+      "remate": "¿BUENOS PARA QUIÉN?",
+      "remate_en": 1.5,
+      "remate_sonido": "trombon",
+      "fondo": "cuarto_dia",
+      "animo": "zombi",
+      "accesorios": [
+        "cobija"
+      ],
+      "duracion": 3.4,
+      "musica": "silencio",
+      "sonido": "alarma"
+    }
+  ],
+  "suggested_fb_audio": "música de suspenso cómico de la biblioteca de Facebook",
+  "caption": "Lo peor es que nunca encontré la respuesta 🐙😵 ¿Qué fue lo último que buscaste de madrugada?",
+  "hashtags": [
+    "#Humor",
+    "#Memes",
+    "#Insomnio",
+    "#Desvelado",
+    "#Reels"
+  ],
+  "best_post_time": "Domingo o lunes, 8:00 PM a 10:00 PM (hora local)"
+}
